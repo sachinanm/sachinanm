@@ -58,11 +58,11 @@
 <details>
 <summary>Plain-text skills list</summary>
 
-- **LLM & GenAI:** OpenAI API, prompt engineering, embeddings, Claude API, structured outputs, tokens and context windows · *learning:* fine-tuning / LoRA, open models (Llama, Qwen)
+- **LLM & GenAI:** OpenAI API, prompt engineering, embeddings, Claude API, structured outputs, tokens and context windows · *learning:* fine-tuning / LoRA, open models (Llama, Qwen), Hugging Face, vLLM / quantization
 - **RAG & Search:** RAG pipelines, Qdrant, chunking and metadata, citations, hybrid search (BM25), re-ranking · *learning:* Graph-RAG
-- **Agents & Evals:** tool calling, LLM evals, Claude Code · *learning:* agentic patterns, LangGraph, MCP, guardrails
-- **Data & ML:** Python, SQL, pandas, ETL, OCR automation, scikit-learn, statistics · *learning:* MLflow
-- **Backend & Cloud:** AWS, FastAPI, Docker, Git, Linux, PostgreSQL, Streamlit · *learning:* Bedrock, SageMaker, Terraform
+- **Agents & Evals:** tool calling, LLM evals, Claude Code, LangChain · *learning:* agentic patterns, LangGraph, MCP, guardrails, prompt-injection defense
+- **Data & ML:** Python, SQL, pandas, ETL, OCR automation, scikit-learn, statistics · *learning:* MLflow, PyTorch, deep learning / transformers, drift monitoring
+- **Backend & Cloud:** AWS, FastAPI, Docker, Git, Linux, PostgreSQL, Streamlit · *learning:* Bedrock, SageMaker, Terraform, Kubernetes, tracing and cost tracking, system design
 - **BI & Low-code:** Power BI, Power Automate, Power Apps, Microsoft Fabric · *learning:* n8n
 - **Domain:** regulatory and compliance, quality / GxP documentation, pharma data (FDA, clinical trials), stakeholder discovery, demos and pilots
 
