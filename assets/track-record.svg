@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" role="img" aria-label="Track record: shipped and building">
+<defs><filter id="gl"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1200" height="300" rx="20" fill="#020805" stroke="#00ff88" stroke-opacity=".25"/>
+<text x="40" y="48" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="13" fill="#00ff88" letter-spacing="2">SHIPPED</text>
+<rect x="40" y="62" width="360" height="82" rx="14" fill="#00ff88" fill-opacity=".06" stroke="#00ff88" stroke-opacity="0.55"/>
+<circle cx="74" cy="103" r="15" fill="#00ff88" fill-opacity=".15" stroke="#00ff88"/>
+<text x="74" y="109" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#00ff88">✓</text>
+<text x="102" y="98" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#e5e7eb">Python automation</text>
+<text x="102" y="122" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#94a3b8">OCR task: 6 h → 3 min</text>
+<rect x="420" y="62" width="360" height="82" rx="14" fill="#00ff88" fill-opacity=".06" stroke="#00ff88" stroke-opacity="0.55"/>
+<circle cx="454" cy="103" r="15" fill="#00ff88" fill-opacity=".15" stroke="#00ff88"/>
+<text x="454" y="109" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#00ff88">✓</text>
+<text x="482" y="98" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#e5e7eb">RAG in production</text>
+<text x="482" y="122" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#94a3b8">ARIS document Q&amp;A, with citations</text>
+<rect x="800" y="62" width="360" height="82" rx="14" fill="#00ff88" fill-opacity=".06" stroke="#00ff88" stroke-opacity="0.55"/>
+<circle cx="834" cy="103" r="15" fill="#00ff88" fill-opacity=".15" stroke="#00ff88"/>
+<text x="834" y="109" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#00ff88">✓</text>
+<text x="862" y="98" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#e5e7eb">Power BI + Power Platform</text>
+<text x="862" y="122" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#94a3b8">Dashboards and flows for business teams</text>
+<text x="40" y="183" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="13" fill="#ffd166" letter-spacing="2">BUILDING</text>
+<rect x="40" y="197" width="360" height="82" rx="14" fill="#ffd166" fill-opacity=".06" stroke="#ffd166" stroke-opacity="0.35"/>
+<circle cx="74" cy="238" r="15" fill="#ffd166" fill-opacity=".15" stroke="#ffd166"><animate attributeName="stroke-opacity" values="1;.2;1" dur="2s" begin="0.0s" repeatCount="indefinite"/></circle>
+<text x="74" y="244" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#ffd166">→</text>
+<text x="102" y="233" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#e5e7eb">Jarvis</text>
+<text x="102" y="257" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#94a3b8">Multi-agent personal copilot</text>
+<rect x="420" y="197" width="360" height="82" rx="14" fill="#ffd166" fill-opacity=".06" stroke="#ffd166" stroke-opacity="0.35"/>
+<circle cx="454" cy="238" r="15" fill="#ffd166" fill-opacity=".15" stroke="#ffd166"><animate attributeName="stroke-opacity" values="1;.2;1" dur="2s" begin="0.4s" repeatCount="indefinite"/></circle>
+<text x="454" y="244" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#ffd166">→</text>
+<text x="482" y="233" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#e5e7eb">Pharma Regulatory Copilot</text>
+<text x="482" y="257" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#94a3b8">RAG on public FDA and trial data</text>
+<rect x="800" y="197" width="360" height="82" rx="14" fill="#ffd166" fill-opacity=".06" stroke="#ffd166" stroke-opacity="0.35"/>
+<circle cx="834" cy="238" r="15" fill="#ffd166" fill-opacity=".15" stroke="#ffd166"><animate attributeName="stroke-opacity" values="1;.2;1" dur="2s" begin="0.8s" repeatCount="indefinite"/></circle>
+<text x="834" y="244" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#ffd166">→</text>
+<text x="862" y="233" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#e5e7eb">Evals + AWS deploy</text>
+<text x="862" y="257" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#94a3b8">Faithfulness tests, cost, latency</text>
+</svg>
