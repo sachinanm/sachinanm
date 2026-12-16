@@ -19,36 +19,32 @@
 
 ### `> projects --featured`
 
-**💊 Pharma Regulatory & Clinical-Trials Copilot** · 🟡 building
-> Ask questions about drug labels and clinical trials and get answers with **exact citations**, so regulatory and quality teams can verify every claim.
-- **Data:** public FDA drug labels (openFDA), ClinicalTrials.gov, PubMed. Public data only.
-- **How:** ingestion and section-aware chunking → hybrid search (BM25 + vectors) → re-ranking → cited answers, with refusal when the evidence isn't there
-- **Proof:** faithfulness and hallucination evals on a golden dataset, p95 latency and cost per answer, a LoRA fine-tuned open model compared with a frontier API
-- **Stack:** Python · FastAPI · Qdrant · LLM APIs · Docker · AWS
-
-**🧪 Drug Safety Signal Predictor** · 🔜 next
-> Flag possible drug–adverse-event safety signals from public **FAERS** reports, the kind of early warning pharmacovigilance teams watch for.
-- **How:** openFDA adverse-event data → feature pipeline → classical ML baselines → evaluation and drift checks
-- **Stack:** Python · pandas · scikit-learn · MLflow · SageMaker
-
 **🏭 ARIS: RAG in production** · ✅ shipped at work
 > A cited Q&A assistant over controlled quality documents, with hybrid search, a vector database and LLM answers with chunk citations. I can't share internal details or code.
 
+#### Industry projects (public data only)
+
+| Project | What it does | Proves | When |
+|---|---|---|---|
+| 💊 **Pharma Regulatory Copilot** | Cited answers over FDA labels, ClinicalTrials.gov and PubMed; refuses when the evidence is missing | Hybrid search, re-ranking, golden-set evals, faithfulness | Q1 |
+| 📑 **Regulatory Change-Impact Agent** | Reads new FDA guidance, maps it to affected SOPs and drafts a change note for human sign-off | LangGraph, Graph-RAG, human-in-the-loop, guardrails | Q1 |
+| 🚦 **LLM Gateway** | One API for many models: caching, retries, rate limits, fallbacks and cost per request | FastAPI, async, Redis, Docker, backend design | Q1 |
+| 🧪 **Drug Safety Signal Predictor** | Flags drug–adverse-event signals from FAERS reports, with drift checks and retraining | Classical ML, statistics, MLflow, SageMaker | Q2 |
+| 🎛️ **Fine-tuned Regulatory Model** | LoRA-tuned open model for regulatory Q&A, served fast and benchmarked against a frontier API | PyTorch, Hugging Face, LoRA, vLLM, quantization | Q2 |
+| ☁️ **Copilot on AWS, production-grade** | Deployed with infrastructure as code, tracing, cost and p95 dashboards, plus prompt-injection red-teaming | Bedrock, Terraform, Kubernetes, CI/CD, LLMOps | Q2 |
+
 #### 🎯 Personal projects
 
-**📈 Stock Breakout Agents** · 🔜 Q2 2027
-> Two agents for my own market research: a **morning scanner** that checks technicals, news and results for breakout setups, and a **chart-analysis agent** that reviews each candidate. It only sends alerts and never places trades.
-- **Skills:** multi-agent orchestration, tool calling, real-time data, LangGraph
-
-**🧠 Jarvis: my personal AI assistant** · 🔜 Q4 2027
-> A multi-agent assistant for myself: a knowledge agent over my notes, drafting help and an orchestrator, with human approval before anything is sent.
-- **Skills:** agent patterns, MCP, memory, evals
+| Project | What it does | Proves | When |
+|---|---|---|---|
+| 📈 **Stock Breakout Agents** | A morning scanner and a chart-analysis agent for my own market research. Alerts only, it never places trades | Multi-agent orchestration, tool calling, MCP | Q1 |
+| 🧠 **Jarvis** | My personal multi-agent assistant for notes, drafting and workflows, with approval before anything is sent | MCP, memory, n8n, agent evals | Q2 |
 
 ### `> now`
 
 | | What I'm on right now |
 |---|---|
-| 🛠️ **Building** | Pharma Regulatory Copilot: label ingestion pipeline and retrieval baseline |
+| 🛠️ **Building** | Pharma Regulatory Copilot: openFDA label ingestion and a retrieval baseline |
 | 🔍 **Exploring** | Agentic patterns, MCP, LLM evals, and building with Claude Code |
 
 ### `> skills --all`
@@ -70,7 +66,10 @@
 
 ### `> plan --2027`
 
-<p align="center"><img src="./assets/roadmap.svg" alt="2027 plan. Q1: RAG done right, Pharma Regulatory Copilot. Q2: agents, Stock Breakout Agents. Q3: ML and fine-tuning, Drug Safety Signal Predictor. Q4: production at scale, Jarvis and the Copilot on AWS." width="100%"/></p>
+Everything above, on one timeline: 8 projects across the first half of 2027, each chosen to prove specific skills from the map.
+
+
+<p align="center"><img src="./assets/roadmap.svg" alt="2027 plan. Q1 RAG and agents: Pharma Regulatory Copilot, Regulatory Change-Impact Agent, LLM Gateway, Stock Breakout Agents. Q2 ML, fine-tuning and production: Drug Safety Signal Predictor, Fine-tuned Regulatory Model, Copilot on AWS, Jarvis." width="100%"/></p>
 
 ### `> stats`
 
