@@ -16,14 +16,37 @@
 
 ### `> track-record`
 
-<p align="center"><img src="./assets/track-record.svg" alt="Shipped: Python automation, RAG in production, Power Platform. Building: Jarvis, Pharma Regulatory Copilot, Evals and AWS." width="100%"/></p>
+<p align="center"><img src="./assets/track-record.svg" alt="Shipped: Python automation, RAG in production, Power Platform. Building: Pharma Regulatory Copilot, Drug Safety Signal Predictor, evals and AWS deploy." width="100%"/></p>
+
+### `> projects --featured`
+
+**💊 Pharma Regulatory & Clinical-Trials Copilot** · 🟡 building
+> Ask questions about drug labels and clinical trials and get answers with **exact citations**, so regulatory and quality teams can verify every claim.
+- **Data:** public FDA drug labels (openFDA), ClinicalTrials.gov, PubMed. Public data only.
+- **How:** ingestion and section-aware chunking → hybrid search (BM25 + vectors) → re-ranking → cited answers, with refusal when the evidence isn't there
+- **Proof:** faithfulness and hallucination evals on a golden dataset, p95 latency and cost per answer, a LoRA fine-tuned open model compared with a frontier API
+- **Stack:** Python · FastAPI · Qdrant · LLM APIs · Docker · AWS
+
+**🧪 Drug Safety Signal Predictor** · 🔜 next
+> Flag possible drug–adverse-event safety signals from public **FAERS** reports, the kind of early warning pharmacovigilance teams watch for.
+- **How:** openFDA adverse-event data → feature pipeline → classical ML baselines → evaluation and drift checks
+- **Stack:** Python · pandas · scikit-learn · MLflow · SageMaker
+
+**🏭 ARIS: RAG in production** · ✅ shipped at work
+> A cited Q&A assistant over controlled quality documents, with hybrid search, a vector database and LLM answers with chunk citations. I can't share internal details or code.
+
+<details>
+<summary>🧠 Side project: Jarvis, my personal AI assistant</summary>
+
+A multi-agent assistant I'm building for myself: a knowledge agent over my notes, drafting help, and an orchestrator, with human approval before anything is sent. It's my playground for agent patterns, MCP and evals.
+
+</details>
 
 ### `> now`
 
 | | What I'm on right now |
 |---|---|
-| 🛠️ **Building** | **Jarvis**, a multi-agent copilot with a knowledge agent, research and content drafting, and human approval before anything is sent |
-| 💊 **Building** | **Pharma Regulatory Copilot**: RAG over public FDA labels, ClinicalTrials.gov and PubMed, with citations and faithfulness evals |
+| 🛠️ **Building** | Pharma Regulatory Copilot: label ingestion pipeline and retrieval baseline |
 | 🔍 **Exploring** | Agentic patterns, MCP, LLM evals, and building with Claude Code |
 | ✍️ **Sharing** | Interactive explainers at **[AI Explained](https://sachinanm.github.io/ai-explained/)**: neural networks, transformers, GenAI basics |
 
@@ -46,7 +69,7 @@
 
 ### `> roadmap --goals`
 
-<p align="center"><img src="./assets/roadmap.svg" alt="Roadmap: Dec 2026 to 2027, from agents and MCP to a Pharma Regulatory Copilot MVP, Jarvis multi-agent live, AWS certifications, and production GenAI for regulated industries" width="100%"/></p>
+<p align="center"><img src="./assets/roadmap.svg" alt="Roadmap: Dec 2026 to 2027, from agents and MCP to a Pharma Regulatory Copilot MVP, a Drug Safety Signal Predictor, AWS certifications, and production GenAI for regulated industries" width="100%"/></p>
 
 ### `> stats`
 
