@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/hero.svg" alt="Sachin Rana · Digital Expert at Merck · building GenAI and agents for regulated industries" width="100%"/></p>
+<p align="center"><img src="./assets/hero.svg" alt="Sachin Rana · Digital Expert at Merck · building production GenAI, RAG and AI agents" width="100%"/></p>
 
 <p align="center">
   <a href="https://linkedin.com/in/sachin-rana-da/"><img src="https://img.shields.io/badge/LinkedIn-connect-00C46A?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1f14" alt="LinkedIn"/></a>
