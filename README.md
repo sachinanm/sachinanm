@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/hero.svg" alt="Sachin Rana · Digital Expert at Merck · building production GenAI, RAG and AI agents" width="100%"/></p>
+<p align="center"><img src="./assets/hero-v2.svg" alt="Sachin Rana · Digital Expert at Merck · building production GenAI, RAG and AI agents" width="100%"/></p>
 
 <p align="center">
   <a href="https://linkedin.com/in/sachin-rana-da/"><img src="https://img.shields.io/badge/LinkedIn-connect-00C46A?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1f14" alt="LinkedIn"/></a>
@@ -15,7 +15,7 @@
 
 ### `> track-record`
 
-<p align="center"><img src="./assets/track-record.svg" alt="Shipped: Python automation, RAG in production, Power Platform. Building: LLM Gateway, Stock Breakout Agents, Jarvis." width="100%"/></p>
+<p align="center"><img src="./assets/track-record-v2.svg" alt="Shipped: Python automation, RAG in production, Power Platform. Building: LLM Gateway, Stock Breakout Agents, Jarvis." width="100%"/></p>
 
 ### `> projects`
 
@@ -47,7 +47,7 @@
 
 ### `> skills --all`
 
-<p align="center"><img src="./assets/skills.svg" alt="Skills map grouped by LLM and GenAI, RAG and search, agents and evals, data and ML, backend and cloud, BI and low-code, and domain" width="100%"/></p>
+<p align="center"><img src="./assets/skills-v2.svg" alt="Skills map grouped by LLM and GenAI, RAG and search, agents and evals, data and ML, backend and cloud, BI and low-code, and domain" width="100%"/></p>
 
 <details>
 <summary>Plain-text skills list</summary>
@@ -67,7 +67,7 @@
 Everything on one timeline: 11 projects across 2027, each chosen to prove specific skills from the map.
 
 
-<p align="center"><img src="./assets/roadmap.svg" alt="2027 plan in four quarters: Q1 RAG and agents, Q2 ML, fine-tuning and production, Q3 multimodal, Q4 systems and scale. 11 personal projects." width="100%"/></p>
+<p align="center"><img src="./assets/plan-2027-v2.svg" alt="2027 plan in four quarters: Q1 RAG and agents, Q2 ML, fine-tuning and production, Q3 multimodal, Q4 systems and scale. 11 personal projects." width="100%"/></p>
 
 ### `> stats`
 
