@@ -141,12 +141,10 @@
 <text x="223" y="612" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="12.5" fill="#eafff3">Regulatory &amp; compliance</text>
 <rect x="419" y="592" width="163" height="30" rx="7" fill="#00ff88" fill-opacity="0.14" stroke="#00ff88" stroke-opacity=".8"/>
 <text x="432" y="612" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="12.5" fill="#eafff3">Quality / GxP docs</text>
-<rect x="590" y="592" width="216" height="30" rx="7" fill="#00ff88" fill-opacity="0.06" stroke="#3fbf7f" stroke-opacity=".8"/>
-<text x="603" y="612" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="12.5" fill="#b5f0cf">Pharma data (FDA, trials)</text>
-<rect x="814" y="592" width="186" height="30" rx="7" fill="#00ff88" fill-opacity="0.14" stroke="#00ff88" stroke-opacity=".8"/>
-<text x="827" y="612" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="12.5" fill="#eafff3">Stakeholder discovery</text>
-<rect x="1007" y="592" width="132" height="30" rx="7" fill="#00ff88" fill-opacity="0.14" stroke="#00ff88" stroke-opacity=".8"/>
-<text x="1020" y="612" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="12.5" fill="#eafff3">Demos &amp; pilots</text>
+<rect x="590" y="592" width="186" height="30" rx="7" fill="#00ff88" fill-opacity="0.14" stroke="#00ff88" stroke-opacity=".8"/>
+<text x="603" y="612" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="12.5" fill="#eafff3">Stakeholder discovery</text>
+<rect x="783" y="592" width="132" height="30" rx="7" fill="#00ff88" fill-opacity="0.14" stroke="#00ff88" stroke-opacity=".8"/>
+<text x="796" y="612" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="12.5" fill="#eafff3">Demos &amp; pilots</text>
 <line x1="40" y1="634" x2="1160" y2="634" stroke="#00ff88" stroke-opacity=".08"/>
 <text x="40" y="672" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="12" fill="#4b7f63">production = used in shipped work · hands-on = built with it · leveling up = learning now</text>
 </svg>

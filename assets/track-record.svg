@@ -21,16 +21,16 @@
 <rect x="40" y="197" width="360" height="82" rx="14" fill="#ffd166" fill-opacity=".06" stroke="#ffd166" stroke-opacity="0.35"/>
 <circle cx="74" cy="238" r="15" fill="#ffd166" fill-opacity=".15" stroke="#ffd166"><animate attributeName="stroke-opacity" values="1;.2;1" dur="2s" begin="0.0s" repeatCount="indefinite"/></circle>
 <text x="74" y="244" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#ffd166">→</text>
-<text x="102" y="233" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#e5e7eb">Pharma Regulatory Copilot</text>
-<text x="102" y="257" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#94a3b8">Cited RAG on FDA labels + trials</text>
+<text x="102" y="233" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#e5e7eb">LLM Gateway</text>
+<text x="102" y="257" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#94a3b8">Caching, retries, fallbacks, cost</text>
 <rect x="420" y="197" width="360" height="82" rx="14" fill="#ffd166" fill-opacity=".06" stroke="#ffd166" stroke-opacity="0.35"/>
 <circle cx="454" cy="238" r="15" fill="#ffd166" fill-opacity=".15" stroke="#ffd166"><animate attributeName="stroke-opacity" values="1;.2;1" dur="2s" begin="0.4s" repeatCount="indefinite"/></circle>
 <text x="454" y="244" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#ffd166">→</text>
-<text x="482" y="233" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#e5e7eb">Drug Safety Signal Predictor</text>
-<text x="482" y="257" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#94a3b8">ML on openFDA adverse events</text>
+<text x="482" y="233" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#e5e7eb">Stock Breakout Agents</text>
+<text x="482" y="257" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#94a3b8">Scanner + chart agents, alerts only</text>
 <rect x="800" y="197" width="360" height="82" rx="14" fill="#ffd166" fill-opacity=".06" stroke="#ffd166" stroke-opacity="0.35"/>
 <circle cx="834" cy="238" r="15" fill="#ffd166" fill-opacity=".15" stroke="#ffd166"><animate attributeName="stroke-opacity" values="1;.2;1" dur="2s" begin="0.8s" repeatCount="indefinite"/></circle>
 <text x="834" y="244" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#ffd166">→</text>
-<text x="862" y="233" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#e5e7eb">Evals + AWS deploy</text>
-<text x="862" y="257" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#94a3b8">Faithfulness, cost, p95 latency</text>
+<text x="862" y="233" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#e5e7eb">Jarvis</text>
+<text x="862" y="257" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#94a3b8">Personal multi-agent assistant</text>
 </svg>

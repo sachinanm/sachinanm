@@ -15,47 +15,34 @@
 
 ### `> track-record`
 
-<p align="center"><img src="./assets/track-record.svg" alt="Shipped: Python automation, RAG in production, Power Platform. Building: Pharma Regulatory Copilot, Drug Safety Signal Predictor, evals and AWS deploy." width="100%"/></p>
+<p align="center"><img src="./assets/track-record.svg" alt="Shipped: Python automation, RAG in production, Power Platform. Building: LLM Gateway, Stock Breakout Agents, Jarvis." width="100%"/></p>
 
-### `> projects --featured`
+### `> projects`
 
 **🏭 ARIS: RAG in production** · ✅ shipped at work
-> A cited Q&A assistant over controlled quality documents, with hybrid search, a vector database and LLM answers with chunk citations. I can't share internal details or code.
+> A cited Q&A assistant over controlled documents, with hybrid search, a vector database and LLM answers with chunk citations. I can't share internal details or code.
 
-#### Industry projects (public data only)
+#### 🎯 Personal projects (2027)
 
 | Project | What it does | Proves | When |
 |---|---|---|---|
-| 💊 **Pharma Regulatory Copilot** | Cited answers over FDA labels, ClinicalTrials.gov and PubMed; refuses when the evidence is missing | Hybrid search, re-ranking, golden-set evals, faithfulness | Q1 |
-| 📑 **Regulatory Change-Impact Agent** | Reads new FDA guidance, maps it to affected SOPs and drafts a change note for human sign-off | LangGraph, Graph-RAG, human-in-the-loop, guardrails | Q1 |
 | 🚦 **LLM Gateway** | One API for many models: caching, retries, rate limits, fallbacks and cost per request | FastAPI, async, Redis, Docker, backend design | Q1 |
-| 🧪 **Drug Safety Signal Predictor** | Flags drug–adverse-event signals from FAERS reports, with drift checks and retraining | Classical ML, statistics, MLflow, SageMaker | Q2 |
-| 🎛️ **Fine-tuned Regulatory Model** | LoRA-tuned open model for regulatory Q&A, served fast and benchmarked against a frontier API | PyTorch, Hugging Face, LoRA, vLLM, quantization | Q2 |
-| ☁️ **Copilot on AWS, production-grade** | Deployed with infrastructure as code, tracing, cost and p95 dashboards, plus prompt-injection red-teaming | Bedrock, Terraform, Kubernetes, CI/CD, LLMOps | Q2 |
-
-#### 🎯 Personal projects
-
-| Project | What it does | Proves | When |
-|---|---|---|---|
-| 📈 **Stock Breakout Agents** | A morning scanner and a chart-analysis agent for my own market research. Alerts only, it never places trades | Multi-agent orchestration, tool calling, MCP | Q1 |
-| 🧠 **Jarvis** | My personal multi-agent assistant for notes, drafting and workflows, with approval before anything is sent | MCP, memory, n8n, agent evals | Q2 |
-
-#### 🔭 Later in 2027 (ideas)
-
-| Project | What it does | Proves | When |
-|---|---|---|---|
-| 🕵️ **Fraud Detection: ML vs LLM** | The same fraud problem solved two ways and compared on accuracy, cost, speed and explainability | Gradient boosting, SHAP, LLM evals, judgement on when not to use an LLM | Q3 |
+| 📈 **Stock Breakout Agents** | A morning scanner and a chart-analysis agent for my own market research. Alerts only, it never places trades | Multi-agent orchestration, LangGraph, tool calling, MCP | Q1 |
+| 🧠 **Jarvis** | My personal multi-agent assistant for notes, drafting and workflows, with approval before anything is sent | Orchestration, memory, MCP, n8n | Q1 → Q2 |
+| 🕵️ **Fraud Detection: ML vs LLM** | The same fraud problem solved two ways, compared on accuracy, cost, speed and explainability | Classical ML, SHAP, MLflow, knowing when not to use an LLM | Q2 |
+| ✍️ **Write-like-me Model** | A small open model LoRA-tuned on my own posts and notes, benchmarked against a frontier API | PyTorch, Hugging Face, LoRA, vLLM | Q2 |
+| ☁️ **Jarvis on AWS** | Jarvis deployed production-grade with IaC, tracing, cost and p95 dashboards, and prompt-injection tests | Bedrock, Terraform, Kubernetes, CI/CD, LLMOps | Q2 |
 | 🎙️ **Voice + Vision Jarvis** | Talk to Jarvis and show it screenshots or documents | Speech-to-text, vision LLMs, multimodal RAG | Q3 |
 | 🎮 **Questline AI Coach** | An AI coach for my learning app that plans sessions, quizzes me and tracks progress | Agents, memory, spaced repetition | Q3 |
 | 📊 **LLM Eval & Observability Platform** | One reusable harness for every app: golden sets, LLM-as-judge, regression checks in CI | Evals at scale, CI, observability | Q4 |
-| 🦀 **Rust Inference Service** | A fast token-streaming model server in Rust, benchmarked against Python | Rust, inference optimisation, performance | Q4 |
+| 🦀 **Rust Inference Service** | A fast token-streaming model server in Rust, benchmarked against Python | Rust, inference optimisation | Q4 |
 | 🌍 **Open-source contributions** | Fixes and features for the LLM libraries I use every day | Reading big codebases, collaboration | Q4 |
 
 ### `> now`
 
 | | What I'm on right now |
 |---|---|
-| 🛠️ **Building** | Pharma Regulatory Copilot: openFDA label ingestion and a retrieval baseline |
+| 🛠️ **Building** | LLM Gateway and Stock Breakout Agents |
 | 🔍 **Exploring** | Agentic patterns, MCP, LLM evals, and building with Claude Code |
 
 ### `> skills --all`
@@ -71,16 +58,16 @@
 - **Data & ML:** Python, SQL, pandas, ETL, OCR automation, scikit-learn, statistics · *learning:* MLflow, PyTorch, deep learning / transformers, drift monitoring, XGBoost + SHAP
 - **Backend & Cloud:** AWS, FastAPI, Docker, Git, Linux, PostgreSQL, Streamlit · *learning:* Bedrock, SageMaker, Terraform, Kubernetes, tracing and cost tracking, system design, distributed systems, Rust
 - **BI & Low-code:** Power BI, Power Automate, Power Apps, Microsoft Fabric · *learning:* n8n
-- **Domain:** regulatory and compliance, quality / GxP documentation, pharma data (FDA, clinical trials), stakeholder discovery, demos and pilots
+- **Domain:** regulatory and compliance, quality / GxP documentation, stakeholder discovery, demos and pilots
 
 </details>
 
 ### `> plan --2027`
 
-Everything on one timeline: 14 projects across 2027, each chosen to prove specific skills from the map.
+Everything on one timeline: 11 projects across 2027, each chosen to prove specific skills from the map.
 
 
-<p align="center"><img src="./assets/roadmap.svg" alt="2027 plan in four quarters: Q1 RAG and agents, Q2 ML, fine-tuning and production, Q3 multimodal and applied ML, Q4 systems and scale. 14 projects." width="100%"/></p>
+<p align="center"><img src="./assets/roadmap.svg" alt="2027 plan in four quarters: Q1 RAG and agents, Q2 ML, fine-tuning and production, Q3 multimodal, Q4 systems and scale. 11 personal projects." width="100%"/></p>
 
 ### `> stats`
 
