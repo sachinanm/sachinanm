@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 860" width="100%" role="img" aria-label="2027 plan. Q1 RAG and agents: Pharma Regulatory Copilot, Regulatory Change-Impact Agent, LLM Gateway, Stock Breakout Agents. Q2 ML, fine-tuning and production: Drug Safety Signal Predictor, Fine-tuned Regulatory Model, Copilot on AWS, Jarvis.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1514" width="100%" role="img" aria-label="2027 plan in four quarters. Q1 RAG and agents: Pharma Regulatory Copilot, Regulatory Change-Impact Agent, LLM Gateway, Stock Breakout Agents. Q2 ML, fine-tuning and production: Drug Safety Signal Predictor, Fine-tuned Regulatory Model, Copilot on AWS, Jarvis. Q3 multimodal and applied ML. Q4 systems and scale.">
 <defs><filter id="gl"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-<rect width="1200" height="860" rx="20" fill="#020805" stroke="#00ff88" stroke-opacity=".25"/>
-<text x="40" y="46" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="15" fill="#00ff88">$ plan --2027 --h1</text>
-<text x="1160" y="46" text-anchor="end" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="12" fill="#4b7f63">8 projects · learn → build → level up</text>
+<rect width="1200" height="1514" rx="20" fill="#020805" stroke="#00ff88" stroke-opacity=".25"/>
+<text x="40" y="46" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="15" fill="#00ff88">$ plan --2027</text>
+<text x="1160" y="46" text-anchor="end" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="12" fill="#4b7f63">14 projects · learn → build → level up</text>
 <rect x="40.0" y="74" width="548" height="722" rx="14" fill="#00ff88" fill-opacity=".03" stroke="#00ff88" stroke-opacity=".35"/>
 <text x="62.0" y="116" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="28" font-weight="700" fill="#00ff88" filter="url(#gl)">Q1</text>
 <text x="112.0" y="114" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="12" fill="#4b7f63">JAN–MAR 2027</text>
@@ -88,6 +88,73 @@
 <line x1="634.0" y1="726" x2="1138" y2="726" stroke="#00ff88" stroke-opacity=".15"/>
 <text x="634.0" y="752" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11" fill="#ffd166" letter-spacing="2">LEVEL UP ▲</text><text x="742.0" y="753" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#fff3cc">ML pipelines, fine-tuning + LLMOps</text>
 <text x="634.0" y="778" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11.5" fill="#7dd3a8">🏅 AWS GenAI Developer Pro</text>
+<rect x="40.0" y="820" width="548" height="630" rx="14" fill="#00ff88" fill-opacity=".03" stroke="#00ff88" stroke-opacity=".35"/>
+<text x="62.0" y="862" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="28" font-weight="700" fill="#00ff88" filter="url(#gl)">Q3</text>
+<text x="112.0" y="860" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="12" fill="#4b7f63">JUL–SEP 2027</text>
+<text x="62.0" y="892" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#eafff3">Multimodal + Applied ML</text>
+<text x="62.0" y="918" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11" fill="#00ff88" letter-spacing="2">LEARN</text>
+<rect x="62" y="928" width="118" height="24" rx="6" fill="none" stroke="#00ff88" stroke-opacity=".55" stroke-dasharray="4 3"/><text x="72" y="944" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11.5" fill="#b5f0cf">Speech-to-text</text>
+<rect x="186" y="928" width="97" height="24" rx="6" fill="none" stroke="#00ff88" stroke-opacity=".55" stroke-dasharray="4 3"/><text x="196" y="944" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11.5" fill="#b5f0cf">Vision LLMs</text>
+<rect x="289" y="928" width="118" height="24" rx="6" fill="none" stroke="#00ff88" stroke-opacity=".55" stroke-dasharray="4 3"/><text x="299" y="944" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11.5" fill="#b5f0cf">Multimodal RAG</text>
+<rect x="413" y="928" width="139" height="24" rx="6" fill="none" stroke="#00ff88" stroke-opacity=".55" stroke-dasharray="4 3"/><text x="423" y="944" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11.5" fill="#b5f0cf">Gradient boosting</text>
+<rect x="62" y="958" width="48" height="24" rx="6" fill="none" stroke="#00ff88" stroke-opacity=".55" stroke-dasharray="4 3"/><text x="72" y="974" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11.5" fill="#b5f0cf">SHAP</text>
+<rect x="116" y="958" width="153" height="24" rx="6" fill="none" stroke="#00ff88" stroke-opacity=".55" stroke-dasharray="4 3"/><text x="126" y="974" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11.5" fill="#b5f0cf">Feature engineering</text>
+<text x="62.0" y="1010" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11" fill="#00ff88" letter-spacing="2">BUILD</text>
+<rect x="58.0" y="1022" width="512" height="118" rx="10" fill="#00ff88" fill-opacity=".05" stroke="#00ff88" stroke-opacity=".4"/>
+<text x="74.0" y="1048" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15.5" font-weight="700" fill="#eafff3">Fraud Detection: ML vs LLM</text>
+<rect x="478" y="1033" width="74" height="20" rx="10" fill="#00ff88" fill-opacity=".14"/><text x="486" y="1047" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="10.5" fill="#00ff88" letter-spacing="1">INDUSTRY</text>
+<text x="74.0" y="1070" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#a9dcc2">Same fraud problem solved two ways, a boosted model vs LLM</text>
+<text x="74.0" y="1088" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#a9dcc2">reasoning, compared on accuracy, cost, speed and</text>
+<text x="74.0" y="1106" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#a9dcc2">explainability</text>
+<text x="74.0" y="1128" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11" fill="#5fae86">XGBoost · SHAP · LLM · evals</text>
+<rect x="58.0" y="1150" width="512" height="100" rx="10" fill="#7cc7ff" fill-opacity=".05" stroke="#7cc7ff" stroke-opacity=".4"/>
+<text x="74.0" y="1176" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15.5" font-weight="700" fill="#eafff3">Voice + Vision Jarvis</text>
+<rect x="478" y="1161" width="74" height="20" rx="10" fill="#7cc7ff" fill-opacity=".14"/><text x="486" y="1175" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="10.5" fill="#7cc7ff" letter-spacing="1">PERSONAL</text>
+<text x="74.0" y="1198" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#a9dcc2">Talk to Jarvis and show it screenshots or documents: it</text>
+<text x="74.0" y="1216" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#a9dcc2">listens, sees and answers</text>
+<text x="74.0" y="1238" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11" fill="#5fae86">Whisper · vision LLM · multimodal RAG</text>
+<rect x="58.0" y="1260" width="512" height="100" rx="10" fill="#7cc7ff" fill-opacity=".05" stroke="#7cc7ff" stroke-opacity=".4"/>
+<text x="74.0" y="1286" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15.5" font-weight="700" fill="#eafff3">Questline AI Coach</text>
+<rect x="478" y="1271" width="74" height="20" rx="10" fill="#7cc7ff" fill-opacity=".14"/><text x="486" y="1285" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="10.5" fill="#7cc7ff" letter-spacing="1">PERSONAL</text>
+<text x="74.0" y="1308" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#a9dcc2">My learning app gets an AI coach that plans sessions, quizzes</text>
+<text x="74.0" y="1326" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#a9dcc2">me and tracks progress</text>
+<text x="74.0" y="1348" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11" fill="#5fae86">agents · memory · spaced repetition</text>
+<line x1="62.0" y1="1380" x2="566" y2="1380" stroke="#00ff88" stroke-opacity=".15"/>
+<text x="62.0" y="1406" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11" fill="#ffd166" letter-spacing="2">LEVEL UP ▲</text><text x="170.0" y="1407" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#fff3cc">Multimodal AI + applied ML judgement</text>
+<text x="62.0" y="1432" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11.5" fill="#7dd3a8">🏅 AWS Solutions Architect</text>
+<rect x="612.0" y="820" width="548" height="630" rx="14" fill="#00ff88" fill-opacity=".03" stroke="#00ff88" stroke-opacity=".35"/>
+<text x="634.0" y="862" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="28" font-weight="700" fill="#00ff88" filter="url(#gl)">Q4</text>
+<text x="684.0" y="860" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="12" fill="#4b7f63">OCT–DEC 2027</text>
+<text x="634.0" y="892" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#eafff3">Systems + Scale</text>
+<text x="634.0" y="918" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11" fill="#00ff88" letter-spacing="2">LEARN</text>
+<rect x="634" y="928" width="48" height="24" rx="6" fill="none" stroke="#00ff88" stroke-opacity=".55" stroke-dasharray="4 3"/><text x="644" y="944" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11.5" fill="#b5f0cf">Rust</text>
+<rect x="688" y="928" width="174" height="24" rx="6" fill="none" stroke="#00ff88" stroke-opacity=".55" stroke-dasharray="4 3"/><text x="698" y="944" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11.5" fill="#b5f0cf">Inference optimisation</text>
+<rect x="868" y="928" width="132" height="24" rx="6" fill="none" stroke="#00ff88" stroke-opacity=".55" stroke-dasharray="4 3"/><text x="878" y="944" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11.5" fill="#b5f0cf">AI system design</text>
+<rect x="634" y="958" width="153" height="24" rx="6" fill="none" stroke="#00ff88" stroke-opacity=".55" stroke-dasharray="4 3"/><text x="644" y="974" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11.5" fill="#b5f0cf">Distributed systems</text>
+<rect x="793" y="958" width="97" height="24" rx="6" fill="none" stroke="#00ff88" stroke-opacity=".55" stroke-dasharray="4 3"/><text x="803" y="974" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11.5" fill="#b5f0cf">Open source</text>
+<text x="634.0" y="1010" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11" fill="#00ff88" letter-spacing="2">BUILD</text>
+<rect x="630.0" y="1022" width="512" height="100" rx="10" fill="#00ff88" fill-opacity=".05" stroke="#00ff88" stroke-opacity=".4"/>
+<text x="646.0" y="1048" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15.5" font-weight="700" fill="#eafff3">LLM Eval &amp; Observability Platform</text>
+<rect x="1050" y="1033" width="74" height="20" rx="10" fill="#00ff88" fill-opacity=".14"/><text x="1058" y="1047" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="10.5" fill="#00ff88" letter-spacing="1">INDUSTRY</text>
+<text x="646.0" y="1070" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#a9dcc2">One reusable harness for every app I build: golden sets,</text>
+<text x="646.0" y="1088" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#a9dcc2">LLM-as-judge, regression checks in CI</text>
+<text x="646.0" y="1110" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11" fill="#5fae86">Python · LLM-as-judge · CI · dashboards</text>
+<rect x="630.0" y="1132" width="512" height="100" rx="10" fill="#ffd166" fill-opacity=".05" stroke="#ffd166" stroke-opacity=".4"/>
+<text x="646.0" y="1158" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15.5" font-weight="700" fill="#eafff3">Rust Inference Service</text>
+<rect x="1072" y="1143" width="52" height="20" rx="10" fill="#ffd166" fill-opacity=".14"/><text x="1080" y="1157" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="10.5" fill="#ffd166" letter-spacing="1">BONUS</text>
+<text x="646.0" y="1180" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#a9dcc2">A fast token-streaming model server in Rust, benchmarked</text>
+<text x="646.0" y="1198" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#a9dcc2">against the Python version</text>
+<text x="646.0" y="1220" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11" fill="#5fae86">Rust · Axum · tokio · streaming</text>
+<rect x="630.0" y="1242" width="512" height="100" rx="10" fill="#7cc7ff" fill-opacity=".05" stroke="#7cc7ff" stroke-opacity=".4"/>
+<text x="646.0" y="1268" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15.5" font-weight="700" fill="#eafff3">Open-source contributions</text>
+<rect x="1043" y="1253" width="81" height="20" rx="10" fill="#7cc7ff" fill-opacity=".14"/><text x="1051" y="1267" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="10.5" fill="#7cc7ff" letter-spacing="1">COMMUNITY</text>
+<text x="646.0" y="1290" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#a9dcc2">Fixes and features shipped to the LLM libraries I use every</text>
+<text x="646.0" y="1308" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#a9dcc2">day</text>
+<text x="646.0" y="1330" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11" fill="#5fae86">LangGraph · vLLM · Qdrant</text>
+<line x1="634.0" y1="1362" x2="1138" y2="1362" stroke="#00ff88" stroke-opacity=".15"/>
+<text x="634.0" y="1388" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11" fill="#ffd166" letter-spacing="2">LEVEL UP ▲</text><text x="742.0" y="1389" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#fff3cc">Senior-level systems thinking</text>
+<text x="634.0" y="1414" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11.5" fill="#7dd3a8">🏅 NVIDIA Gen AI LLMs (optional)</text>
 <circle r="3.5" fill="#00ff88" filter="url(#gl)"><animateMotion dur="1.8s" repeatCount="indefinite" path="M588,435 L612,435"/></circle>
-<text x="600.0" y="836" text-anchor="middle" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="13" fill="#c9f5dc">by mid-2027 → <tspan fill="#ffd166">senior-level GenAI engineering for regulated industries</tspan></text>
+<circle r="3.5" fill="#00ff88" filter="url(#gl)"><animateMotion dur="1.8s" repeatCount="indefinite" path="M588,1135 L612,1135"/></circle>
+<text x="600.0" y="1490" text-anchor="middle" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="13" fill="#c9f5dc">end of 2027 → <tspan fill="#ffd166">a senior AI engineer who ships, measures and scales GenAI</tspan></text>
 </svg>

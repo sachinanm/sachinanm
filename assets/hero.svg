@@ -72,7 +72,7 @@
 <text x="520" y="62" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="13" fill="#00ff88" letter-spacing="2">&gt; WAKE UP, RECRUITER…</text>
 <text x="518" y="126" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="52" font-weight="700" fill="#eafff3" filter="url(#gl)">Sachin Rana<animate attributeName="opacity" values="1;.8;1;1;.9;1" dur="3.5s" repeatCount="indefinite"/></text>
 <text x="520" y="160" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="17" fill="#00ff88">Digital Expert @ Merck<tspan fill="#5b8f73">  ·  </tspan><tspan fill="#9fe8c0">Regulatory · Compliance · Quality</tspan></text>
-<text x="520" y="190" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15.5" fill="#c9f5dc">Building GenAI and agents for regulated industries.</text>
+<text x="520" y="190" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15.5" fill="#c9f5dc">Building production GenAI, RAG and AI agents.</text>
 <rect x="520" y="214" width="640" height="186" rx="12" fill="#020805" fill-opacity=".92" stroke="#00ff88" stroke-opacity=".45"/>
 <text x="538" y="238" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="12" fill="#4ade80">root@sachin:~# ./status --now</text>
 <line x1="520" y1="250" x2="1160" y2="250" stroke="#00ff88" stroke-opacity=".22"/>
