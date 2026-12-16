@@ -3,7 +3,6 @@
 <p align="center">
   <a href="https://linkedin.com/in/sachin-rana-da/"><img src="https://img.shields.io/badge/LinkedIn-connect-00C46A?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1f14" alt="LinkedIn"/></a>
   <a href="mailto:sachinn.rana205@gmail.com"><img src="https://img.shields.io/badge/Email-say%20hi-00C46A?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b1f14" alt="Email"/></a>
-  <a href="https://sachinanm.github.io/ai-explained/"><img src="https://img.shields.io/badge/AI%20Explained-live-00C46A?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0b1f14" alt="AI Explained site"/></a>
   <a href="https://ai-learning-hub-neon-alpha.vercel.app/portfolio"><img src="https://img.shields.io/badge/Portfolio-live-00C46A?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0b1f14" alt="Portfolio"/></a>
 </p>
 
@@ -48,7 +47,6 @@ A multi-agent assistant I'm building for myself: a knowledge agent over my notes
 |---|---|
 | 🛠️ **Building** | Pharma Regulatory Copilot: label ingestion pipeline and retrieval baseline |
 | 🔍 **Exploring** | Agentic patterns, MCP, LLM evals, and building with Claude Code |
-| ✍️ **Sharing** | Interactive explainers at **[AI Explained](https://sachinanm.github.io/ai-explained/)**: neural networks, transformers, GenAI basics |
 
 ### `> skills --all`
 
