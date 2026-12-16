@@ -34,12 +34,15 @@
 **🏭 ARIS: RAG in production** · ✅ shipped at work
 > A cited Q&A assistant over controlled quality documents, with hybrid search, a vector database and LLM answers with chunk citations. I can't share internal details or code.
 
-<details>
-<summary>🧠 Side project: Jarvis, my personal AI assistant</summary>
+#### 🎯 Personal projects
 
-A multi-agent assistant I'm building for myself: a knowledge agent over my notes, drafting help, and an orchestrator, with human approval before anything is sent. It's my playground for agent patterns, MCP and evals.
+**📈 Stock Breakout Agents** · 🔜 Q2 2027
+> Two agents for my own market research: a **morning scanner** that checks technicals, news and results for breakout setups, and a **chart-analysis agent** that reviews each candidate. It only sends alerts and never places trades.
+- **Skills:** multi-agent orchestration, tool calling, real-time data, LangGraph
 
-</details>
+**🧠 Jarvis: my personal AI assistant** · 🔜 Q4 2027
+> A multi-agent assistant for myself: a knowledge agent over my notes, drafting help and an orchestrator, with human approval before anything is sent.
+- **Skills:** agent patterns, MCP, memory, evals
 
 ### `> now`
 
@@ -65,9 +68,9 @@ A multi-agent assistant I'm building for myself: a knowledge agent over my notes
 
 </details>
 
-### `> roadmap --goals`
+### `> plan --2027`
 
-<p align="center"><img src="./assets/roadmap.svg" alt="Roadmap: Dec 2026 to 2027, from agents and MCP to a Pharma Regulatory Copilot MVP, a Drug Safety Signal Predictor, AWS certifications, and production GenAI for regulated industries" width="100%"/></p>
+<p align="center"><img src="./assets/roadmap.svg" alt="2027 plan. Q1: RAG done right, Pharma Regulatory Copilot. Q2: agents, Stock Breakout Agents. Q3: ML and fine-tuning, Drug Safety Signal Predictor. Q4: production at scale, Jarvis and the Copilot on AWS." width="100%"/></p>
 
 ### `> stats`
 

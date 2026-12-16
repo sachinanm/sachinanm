@@ -1,37 +1,88 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="100%" role="img" aria-label="Roadmap and goals for 2027">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 668" width="100%" role="img" aria-label="2027 plan by quarter: what I will learn, build, how, and the skill it levels up">
 <defs><filter id="gl"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-<rect width="1200" height="250" rx="20" fill="#020805" stroke="#00ff88" stroke-opacity=".25"/>
-<text x="40" y="44" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="14" fill="#00ff88">$ roadmap --goals</text>
-<line x1="120" y1="100" x2="1080" y2="100" stroke="#00ff88" stroke-opacity=".25" stroke-width="2" stroke-dasharray="5 6"/>
-<line x1="120" y1="100" x2="120" y2="100" stroke="#00ff88" stroke-width="3"><animate attributeName="x2" values="120;1080;1080" keyTimes="0;.7;1" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0" keyTimes="0;.85;1" dur="6s" repeatCount="indefinite"/></line>
-<circle cx="120" cy="100" r="10" fill="#020805" stroke="#00ff88" stroke-width="2.5" filter="url(#gl)"><animate attributeName="r" values="9;13;9" dur="2s" repeatCount="indefinite"/></circle>
-<text x="120" y="74" text-anchor="middle" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="13" font-weight="700" fill="#00ff88">DEC 2026</text>
-<text x="120" y="134" text-anchor="middle" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11" fill="#00ff88" letter-spacing="2">NOW</text>
-<text x="120" y="166" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#c9f5dc">Copilot data pipeline</text>
-<text x="120" y="190" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#c9f5dc">Agentic patterns + MCP</text>
-<text x="120" y="214" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#c9f5dc">Retrieval baseline</text>
-<circle cx="360" cy="100" r="7" fill="#020805" stroke="#00ff88" stroke-width="2.5"/>
-<text x="360" y="74" text-anchor="middle" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="13" font-weight="700" fill="#00ff88">JAN 2027</text>
-<text x="360" y="134" text-anchor="middle" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11" fill="#00ff88" letter-spacing="2">BUILD</text>
-<text x="360" y="166" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#c9f5dc">Pharma label pipeline (openFDA)</text>
-<text x="360" y="190" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#c9f5dc">LLM gateway (FastAPI)</text>
-<text x="360" y="214" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#c9f5dc">Agents + evals deep dive</text>
-<circle cx="600" cy="100" r="7" fill="#020805" stroke="#00ff88" stroke-width="2.5"/>
-<text x="600" y="74" text-anchor="middle" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="13" font-weight="700" fill="#00ff88">MAR 2027</text>
-<text x="600" y="134" text-anchor="middle" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11" fill="#00ff88" letter-spacing="2">SHIP</text>
-<text x="600" y="166" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#c9f5dc">Pharma Regulatory Copilot MVP</text>
-<text x="600" y="190" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#c9f5dc">AWS AI Practitioner</text>
-<text x="600" y="214" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#c9f5dc">Faithfulness evals</text>
-<circle cx="840" cy="100" r="7" fill="#020805" stroke="#00ff88" stroke-width="2.5"/>
-<text x="840" y="74" text-anchor="middle" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="13" font-weight="700" fill="#00ff88">MAY 2027</text>
-<text x="840" y="134" text-anchor="middle" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11" fill="#00ff88" letter-spacing="2">SCALE</text>
-<text x="840" y="166" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#c9f5dc">Drug Safety Signal Predictor</text>
-<text x="840" y="190" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#c9f5dc">Copilot on AWS + LoRA model</text>
-<text x="840" y="214" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#c9f5dc">AWS GenAI Developer Pro</text>
-<circle cx="1080" cy="100" r="10" fill="#020805" stroke="#ffd166" stroke-width="2.5" filter="url(#gl)"><animate attributeName="r" values="9;13;9" dur="2s" repeatCount="indefinite"/></circle>
-<text x="1080" y="74" text-anchor="middle" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="13" font-weight="700" fill="#ffd166">2027</text>
-<text x="1080" y="134" text-anchor="middle" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11" fill="#ffd166" letter-spacing="2">GOAL</text>
-<text x="1080" y="166" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#fff3cc">Senior-level GenAI engineering</text>
-<text x="1080" y="190" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#fff3cc">Production agents + RAG</text>
-<text x="1080" y="214" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#fff3cc">AI for regulated industries</text>
+<rect width="1200" height="668" rx="20" fill="#020805" stroke="#00ff88" stroke-opacity=".25"/>
+<text x="40" y="46" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="15" fill="#00ff88">$ plan --2027</text>
+<text x="1160" y="46" text-anchor="end" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="12" fill="#4b7f63">learn → build → level up</text>
+<rect x="40" y="78" width="270" height="520" rx="14" fill="#00ff88" fill-opacity=".035" stroke="#00ff88" stroke-opacity=".35"/>
+<text x="60" y="118" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="26" font-weight="700" fill="#00ff88" filter="url(#gl)">Q1</text>
+<text x="106" y="116" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="12" fill="#4b7f63">JAN–MAR</text>
+<text x="60" y="146" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#eafff3">RAG, done right</text>
+<text x="60" y="176" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11" fill="#00ff88" letter-spacing="2">LEARN</text>
+<rect x="60" y="186" width="111" height="24" rx="6" fill="none" stroke="#00ff88" stroke-opacity=".55" stroke-dasharray="4 3"/><text x="70" y="202" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11.5" fill="#b5f0cf">Hybrid search</text>
+<rect x="177" y="186" width="90" height="24" rx="6" fill="none" stroke="#00ff88" stroke-opacity=".55" stroke-dasharray="4 3"/><text x="187" y="202" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11.5" fill="#b5f0cf">Re-ranking</text>
+<rect x="60" y="216" width="83" height="24" rx="6" fill="none" stroke="#00ff88" stroke-opacity=".55" stroke-dasharray="4 3"/><text x="70" y="232" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11.5" fill="#b5f0cf">LLM evals</text>
+<rect x="149" y="216" width="69" height="24" rx="6" fill="none" stroke="#00ff88" stroke-opacity=".55" stroke-dasharray="4 3"/><text x="159" y="232" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11.5" fill="#b5f0cf">FastAPI</text>
+<text x="60" y="272" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11" fill="#00ff88" letter-spacing="2">BUILD</text>
+<text x="60" y="296" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#eafff3">Pharma Regulatory Copilot</text>
+<text x="60" y="331" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11" fill="#00ff88" letter-spacing="2">HOW</text>
+<text x="60" y="353" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#9fdcbc">openFDA ingest → hybrid</text>
+<text x="60" y="372" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#9fdcbc">retrieval → cited answers,</text>
+<text x="60" y="391" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#9fdcbc">scored on a golden set</text>
+<line x1="60" y1="480" x2="290" y2="480" stroke="#00ff88" stroke-opacity=".15"/>
+<text x="60" y="498" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11" fill="#ffd166" letter-spacing="2">LEVEL UP ▲</text>
+<text x="60" y="520" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="600" fill="#fff3cc">Production RAG with eval</text>
+<text x="60" y="540" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="600" fill="#fff3cc">numbers</text>
+<text x="60" y="576" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11.5" fill="#7dd3a8">🏅 AWS AI Practitioner</text>
+<path d="M312 338.0 l16 0" stroke="#00ff88" stroke-width="2" stroke-opacity=".6"/><circle r="3" fill="#00ff88" filter="url(#gl)"><animateMotion dur="2.4s" begin="0.0s" repeatCount="indefinite" path="M312,338.0 L328,338.0"/></circle>
+<rect x="330" y="78" width="270" height="520" rx="14" fill="#00ff88" fill-opacity=".035" stroke="#00ff88" stroke-opacity=".35"/>
+<text x="350" y="118" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="26" font-weight="700" fill="#00ff88" filter="url(#gl)">Q2</text>
+<text x="396" y="116" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="12" fill="#4b7f63">APR–JUN</text>
+<text x="350" y="146" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#eafff3">Agents</text>
+<text x="350" y="176" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11" fill="#00ff88" letter-spacing="2">LEARN</text>
+<rect x="350" y="186" width="83" height="24" rx="6" fill="none" stroke="#00ff88" stroke-opacity=".55" stroke-dasharray="4 3"/><text x="360" y="202" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11.5" fill="#b5f0cf">LangGraph</text>
+<rect x="439" y="186" width="41" height="24" rx="6" fill="none" stroke="#00ff88" stroke-opacity=".55" stroke-dasharray="4 3"/><text x="449" y="202" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11.5" fill="#b5f0cf">MCP</text>
+<rect x="350" y="216" width="104" height="24" rx="6" fill="none" stroke="#00ff88" stroke-opacity=".55" stroke-dasharray="4 3"/><text x="360" y="232" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11.5" fill="#b5f0cf">Tool calling</text>
+<rect x="460" y="216" width="90" height="24" rx="6" fill="none" stroke="#00ff88" stroke-opacity=".55" stroke-dasharray="4 3"/><text x="470" y="232" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11.5" fill="#b5f0cf">Guardrails</text>
+<text x="350" y="272" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11" fill="#00ff88" letter-spacing="2">BUILD</text>
+<text x="350" y="296" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#eafff3">Stock Breakout Agents</text>
+<text x="350" y="331" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11" fill="#00ff88" letter-spacing="2">HOW</text>
+<text x="350" y="353" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#9fdcbc">Scanner agent + chart agent on</text>
+<text x="350" y="372" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#9fdcbc">live market data. Alerts only,</text>
+<text x="350" y="391" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#9fdcbc">no auto-trading</text>
+<line x1="350" y1="480" x2="580" y2="480" stroke="#00ff88" stroke-opacity=".15"/>
+<text x="350" y="498" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11" fill="#ffd166" letter-spacing="2">LEVEL UP ▲</text>
+<text x="350" y="520" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="600" fill="#fff3cc">Multi-agent orchestration</text>
+<text x="350" y="576" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11.5" fill="#7dd3a8">🏅 AWS GenAI Developer Pro</text>
+<path d="M602 338.0 l16 0" stroke="#00ff88" stroke-width="2" stroke-opacity=".6"/><circle r="3" fill="#00ff88" filter="url(#gl)"><animateMotion dur="2.4s" begin="0.6s" repeatCount="indefinite" path="M602,338.0 L618,338.0"/></circle>
+<rect x="620" y="78" width="270" height="520" rx="14" fill="#00ff88" fill-opacity=".035" stroke="#00ff88" stroke-opacity=".35"/>
+<text x="640" y="118" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="26" font-weight="700" fill="#00ff88" filter="url(#gl)">Q3</text>
+<text x="686" y="116" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="12" fill="#4b7f63">JUL–SEP</text>
+<text x="640" y="146" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#eafff3">ML + fine-tuning</text>
+<text x="640" y="176" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11" fill="#00ff88" letter-spacing="2">LEARN</text>
+<rect x="640" y="186" width="104" height="24" rx="6" fill="none" stroke="#00ff88" stroke-opacity=".55" stroke-dasharray="4 3"/><text x="650" y="202" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11.5" fill="#b5f0cf">Classical ML</text>
+<rect x="750" y="186" width="90" height="24" rx="6" fill="none" stroke="#00ff88" stroke-opacity=".55" stroke-dasharray="4 3"/><text x="760" y="202" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11.5" fill="#b5f0cf">Statistics</text>
+<rect x="640" y="216" width="48" height="24" rx="6" fill="none" stroke="#00ff88" stroke-opacity=".55" stroke-dasharray="4 3"/><text x="650" y="232" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11.5" fill="#b5f0cf">LoRA</text>
+<rect x="694" y="216" width="62" height="24" rx="6" fill="none" stroke="#00ff88" stroke-opacity=".55" stroke-dasharray="4 3"/><text x="704" y="232" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11.5" fill="#b5f0cf">MLflow</text>
+<text x="640" y="272" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11" fill="#00ff88" letter-spacing="2">BUILD</text>
+<text x="640" y="296" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#eafff3">Drug Safety Signal</text>
+<text x="640" y="317" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#eafff3">Predictor</text>
+<text x="640" y="352" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11" fill="#00ff88" letter-spacing="2">HOW</text>
+<text x="640" y="374" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#9fdcbc">FAERS pipeline → ML baselines →</text>
+<text x="640" y="393" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#9fdcbc">drift checks, plus a LoRA model</text>
+<text x="640" y="412" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#9fdcbc">vs API</text>
+<line x1="640" y1="480" x2="870" y2="480" stroke="#00ff88" stroke-opacity=".15"/>
+<text x="640" y="498" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11" fill="#ffd166" letter-spacing="2">LEVEL UP ▲</text>
+<text x="640" y="520" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="600" fill="#fff3cc">ML pipelines + model</text>
+<text x="640" y="540" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="600" fill="#fff3cc">comparison</text>
+<path d="M892 338.0 l16 0" stroke="#00ff88" stroke-width="2" stroke-opacity=".6"/><circle r="3" fill="#00ff88" filter="url(#gl)"><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite" path="M892,338.0 L908,338.0"/></circle>
+<rect x="910" y="78" width="270" height="520" rx="14" fill="#00ff88" fill-opacity=".035" stroke="#00ff88" stroke-opacity=".35"/>
+<text x="930" y="118" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="26" font-weight="700" fill="#00ff88" filter="url(#gl)">Q4</text>
+<text x="976" y="116" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="12" fill="#4b7f63">OCT–DEC</text>
+<text x="930" y="146" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#eafff3">Production at scale</text>
+<text x="930" y="176" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11" fill="#00ff88" letter-spacing="2">LEARN</text>
+<rect x="930" y="186" width="90" height="24" rx="6" fill="none" stroke="#00ff88" stroke-opacity=".55" stroke-dasharray="4 3"/><text x="940" y="202" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11.5" fill="#b5f0cf">AWS deploy</text>
+<rect x="1026" y="186" width="83" height="24" rx="6" fill="none" stroke="#00ff88" stroke-opacity=".55" stroke-dasharray="4 3"/><text x="1036" y="202" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11.5" fill="#b5f0cf">Terraform</text>
+<rect x="930" y="216" width="118" height="24" rx="6" fill="none" stroke="#00ff88" stroke-opacity=".55" stroke-dasharray="4 3"/><text x="940" y="232" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11.5" fill="#b5f0cf">Tracing + cost</text>
+<rect x="930" y="246" width="111" height="24" rx="6" fill="none" stroke="#00ff88" stroke-opacity=".55" stroke-dasharray="4 3"/><text x="940" y="262" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11.5" fill="#b5f0cf">System design</text>
+<text x="930" y="302" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11" fill="#00ff88" letter-spacing="2">BUILD</text>
+<text x="930" y="326" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#eafff3">Jarvis + Copilot on AWS</text>
+<text x="930" y="361" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11" fill="#00ff88" letter-spacing="2">HOW</text>
+<text x="930" y="383" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#9fdcbc">Personal multi-agent assistant;</text>
+<text x="930" y="402" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#9fdcbc">the Copilot deployed with</text>
+<text x="930" y="421" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#9fdcbc">tracing, cost and p95 dashboards</text>
+<line x1="930" y1="480" x2="1160" y2="480" stroke="#00ff88" stroke-opacity=".15"/>
+<text x="930" y="498" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11" fill="#ffd166" letter-spacing="2">LEVEL UP ▲</text>
+<text x="930" y="520" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="600" fill="#fff3cc">LLMOps + system design</text>
+<text x="930" y="576" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="11.5" fill="#7dd3a8">🏅 AWS Solutions Architect</text>
+<text x="600.0" y="642" text-anchor="middle" font-family="JetBrains Mono,Consolas,Menlo,monospace" font-size="13" fill="#c9f5dc">end of 2027 → <tspan fill="#ffd166">senior-level GenAI engineering for regulated industries</tspan></text>
 </svg>
